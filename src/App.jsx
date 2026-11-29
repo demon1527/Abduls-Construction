@@ -15,7 +15,7 @@ const routes = {
 };
 
 function App() {
-  const pathname = window.location.pathname.replace(/\\/+$/, "") || "/";
+  const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
   const Page = routes[pathname];
   return (
     <>
