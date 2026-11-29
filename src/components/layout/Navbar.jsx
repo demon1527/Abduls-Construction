@@ -26,7 +26,7 @@ export default function Navbar() {
         <a href="/" className="navbar-logo" onClick={() => setMenuOpen(false)}><img src="/logo/logo.png" alt="Abdul's Construction" /></a>
         <a href="/contact" className="navbar-contact"><span>Start a Project</span><ArrowUpRight size={18} /></a>
         <nav className={`navbar-mobile-menu ${menuOpen ? "active" : ""}`} aria-label="Main navigation">
-          {navLinks.map((link, index) => <a key={link.name} href={link.href} onClick={() => setMenuOpen(false)}><span>0{index + 1}</span>{link.name}<ArrowUpRight size={16} /></a>)}
+          {navLinks.map((link) => <a key={link.name} href={link.href} onClick={() => setMenuOpen(false)}>{link.name}<ArrowUpRight size={16} /></a>)}
         </nav>
       </div>
     </header>
