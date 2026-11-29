@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Menu, X, ArrowUpRight } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import "../../styles/components/Navbar.css";
 
 const navLinks = [
@@ -16,11 +16,6 @@ export default function Navbar() {
   return (
     <header className="navbar">
       <div className="navbar-inner container">
-        <a href="#home" className="navbar-logo">
-          <span className="logo-main">ABDUL'S</span>
-          <span className="logo-sub">CONSTRUCTION</span>
-        </a>
-
         <nav className={`navbar-links ${menuOpen ? "active" : ""}`}>
           {navLinks.map((link) => (
             <a
@@ -33,8 +28,8 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <a href="#contact" className="navbar-cta">
-          Let's Talk <ArrowUpRight size={16} />
+        <a href="#home" className="navbar-logo">
+          <img src="/logo/logo.png" alt="Abdul's Construction" />
         </a>
 
         <button

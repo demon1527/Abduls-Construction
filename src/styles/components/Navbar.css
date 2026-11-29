@@ -4,107 +4,119 @@
   left: 0;
   width: 100%;
   z-index: 1000;
-  padding: 24px 0;
-  background: transparent;
+  padding: 0;
+  height: 100px;
+  background: #292929;
 }
 
 .navbar-inner {
+  position: relative;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
+  height: 100%;
 }
 
-.navbar-logo {
-  display: flex;
-  flex-direction: column;
-  line-height: 1;
-}
-
-.logo-main {
-  font-family: var(--font-heading);
-  font-size: 26px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-}
-
-.logo-sub {
-  font-size: 9px;
-  letter-spacing: 4px;
-  margin-top: 6px;
-}
-
+/* LEFT NAVIGATION */
 .navbar-links {
   display: flex;
   align-items: center;
-  gap: 38px;
+  gap: 34px;
 }
 
 .navbar-links a {
-  font-size: 13px;
-  font-weight: 500;
-  transition: color 0.3s;
+  color: #f5f3ef;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
 }
 
 .navbar-links a:hover {
-  color: var(--color-bronze);
+  color: #b08d57;
 }
 
-.navbar-cta {
+/* PERFECTLY CENTERED LOGO */
+.navbar-logo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
   display: flex;
   align-items: center;
-  gap: 8px;
-  background: var(--color-dark);
-  color: white;
-  padding: 13px 20px;
-  font-size: 12px;
-  transition: 0.3s;
+  justify-content: center;
 }
 
-.navbar-cta:hover {
-  background: var(--color-bronze);
+.navbar-logo img {
+  width: 170px;
+  max-height: 75px;
+  object-fit: contain;
 }
 
+/* MOBILE MENU BUTTON */
 .navbar-toggle {
   display: none;
-  background: none;
+  color: #f5f3ef;
+  background: transparent;
   border: none;
   cursor: pointer;
-  color: var(--color-dark);
 }
 
+/* TABLET */
 @media (max-width: 900px) {
+  .navbar {
+    height: 85px;
+  }
+
   .navbar-links {
     gap: 20px;
   }
 
-  .navbar-cta {
-    display: none;
+  .navbar-links a {
+    font-size: 11px;
+  }
+
+  .navbar-logo img {
+    width: 135px;
   }
 }
 
+/* MOBILE */
 @media (max-width: 700px) {
   .navbar {
-    padding: 20px 0;
+    height: 75px;
+  }
+
+  .navbar-inner {
+    justify-content: space-between;
   }
 
   .navbar-toggle {
     display: block;
-    z-index: 1001;
+    z-index: 1002;
+  }
+
+  .navbar-logo {
+    left: 50%;
+  }
+
+  .navbar-logo img {
+    width: 125px;
+    max-height: 60px;
   }
 
   .navbar-links {
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 100%;
+    position: fixed;
+    inset: 0;
     height: 100vh;
-    background: var(--color-bg);
+    background: #292929;
     display: flex;
     flex-direction: column;
+    align-items: center;
     justify-content: center;
     gap: 32px;
-    transform: translateX(100%);
+    transform: translateX(-100%);
     transition: transform 0.4s ease;
+    z-index: 1001;
   }
 
   .navbar-links.active {
