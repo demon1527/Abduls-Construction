@@ -18,7 +18,6 @@ export default function Navbar() {
     const closeOnEscape = (event) => {
       if (event.key === "Escape") setMenuOpen(false);
     };
-
     window.addEventListener("keydown", closeOnEscape);
     return () => window.removeEventListener("keydown", closeOnEscape);
   }, []);
@@ -26,27 +25,6 @@ export default function Navbar() {
   return (
     <header className="navbar">
       <div className="navbar-inner">
-        <a
-          href="#home"
-          className="navbar-logo"
-          onClick={() => setMenuOpen(false)}
-        >
-          <img src="/logo/logo.png" alt="Abdul's Construction" />
-        </a>
-
-        <nav className="navbar-desktop-links">
-          {navLinks.map((link) => (
-            <a key={link.name} href={link.href}>
-              {link.name}
-            </a>
-          ))}
-        </nav>
-
-        <a href="#contact" className="navbar-contact">
-          <span>Start a Project</span>
-          <ArrowUpRight size={18} />
-        </a>
-
         <button
           className="navbar-toggle"
           onClick={() => setMenuOpen((open) => !open)}
@@ -56,36 +34,25 @@ export default function Navbar() {
           {menuOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
 
-        <div className={`navbar-mobile-menu ${menuOpen ? "active" : ""}`}>
+        <a href="#home" className="navbar-logo" onClick={() => setMenuOpen(false)}>
+          <img src="/logo/logo.png" alt="Abdul's Construction" />
+        </a>
+
+        <a href="#contact" className="navbar-contact">
+          <span>Start a Project</span>
+          <ArrowUpRight size={18} />
+        </a>
+
+        <nav className={`navbar-mobile-menu ${menuOpen ? "active" : ""}`} aria-label="Main navigation">
           {navLinks.map((link, index) => (
-            <a
-              key={link.name}
-              href={link.href}
-              onClick={() => setMenuOpen(false)}
-            >
+            <a key={link.name} href={link.href} onClick={() => setMenuOpen(false)}>
               <span>0{index + 1}</span>
               {link.name}
               <ArrowUpRight size={16} />
             </a>
           ))}
-
-          <a
-            className="mobile-cta"
-            href="#contact"
-            onClick={() => setMenuOpen(false)}
-          >
-            Start a Project <ArrowUpRight size={17} />
-          </a>
-        </div>
+        </nav>
       </div>
-
-      {menuOpen && (
-        <button
-          className="navbar-dismiss"
-          onClick={() => setMenuOpen(false)}
-          aria-label="Close menu"
-        />
-      )}
     </header>
   );
 }
