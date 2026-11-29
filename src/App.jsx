@@ -1,24 +1,26 @@
 import Navbar from "./components/layout/Navbar";
-import Hero from "./components/sections/Hero";
-import Overview from "./components/sections/Overview";
-import Services from "./components/sections/Services";
-import Projects from "./components/sections/Projects";
-import Process from "./components/sections/Process";
-import Contact from "./components/sections/Contact";
 import Footer from "./components/layout/Footer";
+import Home from "./pages/Home";
+import About from "./pages/About";
+import ServicesPage from "./pages/ServicesPage";
+import ProjectsPage from "./pages/ProjectsPage";
+import ContactPage from "./pages/ContactPage";
+
+const routes = {
+  "/": Home,
+  "/about": About,
+  "/services": ServicesPage,
+  "/projects": ProjectsPage,
+  "/contact": ContactPage,
+};
 
 function App() {
+  const pathname = window.location.pathname.replace(/\\/+$/, "") || "/";
+  const Page = routes[pathname];
   return (
     <>
       <Navbar />
-      <main>
-        <Hero />
-        <Overview />
-        <Services />
-        <Projects />
-        <Process />
-        <Contact />
-      </main>
+      <main>{Page ? <Page /> : <div className="container section-pad"><h1>Page not found</h1><a href="/">Return home</a></div>}</main>
       <Footer />
     </>
   );
