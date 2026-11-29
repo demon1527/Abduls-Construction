@@ -47,8 +47,7 @@ export default function Hero() {
         </a>
 
         <div className="hero-location">
-          <span>BAHRIA TOWN PHASE 8</span>
-          <span>RAWALPINDI, PAKISTAN</span>
+          <span>ISLAMABAD, PAKISTAN</span>
         </div>
       </div>
     </section>

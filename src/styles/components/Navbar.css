@@ -17,7 +17,7 @@
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  background: #242424;
+  background: #2a2828;
   border: 1px solid rgba(255,255,255,.07);
   border-radius: 999px;
   box-shadow: 0 12px 34px rgba(0,0,0,.12);
