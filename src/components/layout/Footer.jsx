@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="footer-main container">
         <div className="footer-brand">
           <a href="/" className="footer-logo"><img src="/logo/logo.png" alt="Arcline Associates" /></a>
-          <p>Building homes with care, experience, and a commitment to quality that lasts.</p>
+          <p>Where Vision Takes Shape. Building homes with care, experience, and a commitment to lasting quality.</p>
         </div>
         <div className="footer-column"><h4>OUR SERVICES</h4>{services.map((service) => <a href="/services" key={service}>{service}</a>)}</div>
       </div>
