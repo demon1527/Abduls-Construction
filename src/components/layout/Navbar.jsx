@@ -1,0 +1,34 @@
+import { useState, useEffect } from "react";
+import { Menu, X, ArrowUpRight } from "lucide-react";
+import "../../styles/components/Navbar.css";
+
+const navLinks = [
+  { name: "Home", href: "/" },
+  { name: "Projects", href: "/projects" },
+  { name: "Services", href: "/services" },
+  { name: "About", href: "/about" },
+  { name: "Contact", href: "/contact" },
+];
+
+export default function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  useEffect(() => {
+    const closeOnEscape = (event) => { if (event.key === "Escape") setMenuOpen(false); };
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, []);
+  return (
+    <header className="navbar">
+      <div className="navbar-inner">
+        <button className="navbar-toggle" onClick={() => setMenuOpen((open) => !open)} aria-label={menuOpen ? "Close menu" : "Open menu"} aria-expanded={menuOpen}>
+          {menuOpen ? <X size={22} /> : <Menu size={22} />}
+        </button>
+        <a href="/" className="navbar-logo" onClick={() => setMenuOpen(false)}><img src="/logo/logo.png" alt="Abdul's Construction" /></a>
+        <a href="/contact" className="navbar-contact"><span>Start a Project</span><ArrowUpRight size={18} /></a>
+        <nav className={`navbar-mobile-menu ${menuOpen ? "active" : ""}`} aria-label="Main navigation">
+          {navLinks.map((link) => <a key={link.name} href={link.href} onClick={() => setMenuOpen(false)}>{link.name}<ArrowUpRight size={16} /></a>)}
+        </nav>
+      </div>
+    </header>
+  );
+}
