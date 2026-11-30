@@ -97,42 +97,6 @@
 .contact-form-bottom{display:flex;justify-content:space-between;gap:15px;border-top:1px solid rgba(0,0,0,.13);padding-top:20px;margin-top:55px;font-size:9px;letter-spacing:.13em;color:#777}
 @media(max-width:800px){.intro-grid,.about-story-grid,.home-project-grid,.projects-page-heading,.contact-page-grid{grid-template-columns:1fr;gap:35px}.intro-grid .page-eyebrow{grid-column:auto}.intro-photo{min-height:300px}.intro-stat{max-width:350px}.home-service-grid{grid-template-columns:1fr}.home-service-card{min-height:230px}.project-image,.about-image{min-height:340px}.services-detail-grid{grid-template-columns:1fr}.projects-gallery{grid-template-columns:1fr 1fr}.gallery-card{min-height:330px}.gallery-one{grid-column:1/-1}.page-cta-band .page-container{align-items:flex-start;flex-direction:column}.contact-form-bottom{flex-direction:column}.inner-hero{padding-top:130px}}
 @media(max-width:520px){.page-section{padding:70px 0}.inner-hero h1{font-size:48px}.projects-gallery{grid-template-columns:1fr}.gallery-one{grid-column:auto}.gallery-card{min-height:300px}.projects-note{flex-direction:column;align-items:flex-start;gap:16px}.values-grid{grid-template-columns:1fr}.values-grid article{border-right:0;border-bottom:1px solid rgba(0,0,0,.12);margin-right:0;padding:25px 0}.values-grid article:last-child{border-bottom:0}.services-detail-card{padding:25px}.home-project-grid{gap:30px}}
-
-
-/* Contact page — Starrex-inspired inquiry layout, adapted to the construction palette */
-.contact-hero{ text-align:center; padding-top:clamp(145px,17vw,220px); padding-bottom:clamp(90px,10vw,130px); }
-.contact-hero .page-container{display:flex;flex-direction:column;align-items:center}
-.contact-hero h1{margin:24px 0 20px}
-.contact-hero>div>p:last-child{max-width:610px}
-.contact-page-content{background:#222220;color:#f7f5f0}
-.contact-page-grid{grid-template-columns:.88fr 1.12fr;gap:8%;align-items:start}
-.contact-info{padding:22px 0}
-.contact-info h2{font:400 clamp(38px,4.5vw,60px)/1.1 var(--font-heading);letter-spacing:-.035em;margin:22px 0}
-.contact-info h2 em,.contact-form-heading h3 em{font-style:italic;color:var(--color-bronze)}
-.contact-intro-copy{font-size:14px;line-height:1.9;color:#aaa79f;max-width:440px;margin-bottom:32px}
-.contact-info .contact-detail{border-top:1px solid rgba(255,255,255,.13);padding:22px 0}
-.contact-info .contact-detail strong{color:#f7f5f0}
-.contact-info .contact-detail p{color:#aaa79f}
-.contact-side-note{display:flex;flex-direction:column;gap:9px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.13);font-size:9px;letter-spacing:.16em;color:#8f8b82}
-.contact-form-panel{background:rgba(247,245,240,.055);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:clamp(25px,4vw,48px);box-shadow:0 20px 70px rgba(0,0,0,.18);backdrop-filter:blur(14px)}
-.contact-form-heading h3{font:400 clamp(30px,3.5vw,43px)/1.12 var(--font-heading);margin-top:17px}
-.contact-form-heading h3 em{font-style:italic}
-.contact-form-heading>p:last-child{font-size:13px;color:#aaa79f;margin-top:12px}
-.project-inquiry-form{display:flex;flex-direction:column;gap:19px;margin-top:32px}
-.contact-field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.project-inquiry-form label{display:flex;flex-direction:column;gap:9px;font-size:11px;letter-spacing:.04em;color:#e7e3da}
-.project-inquiry-form label span{color:var(--color-bronze)}
-.project-inquiry-form label small{display:inline;color:#8e8a81;font-size:10px}
-.project-inquiry-form input,.project-inquiry-form select,.project-inquiry-form textarea{width:100%;border:1px solid rgba(255,255,255,.14);border-radius:6px;background:rgba(255,255,255,.055);color:#f7f5f0;padding:14px 15px;font:400 12px var(--font-body);outline:none;transition:border-color .2s,box-shadow .2s}
-.project-inquiry-form input::placeholder,.project-inquiry-form textarea::placeholder{color:#858178}
-.project-inquiry-form select{color:#c9c4b9}
-.project-inquiry-form select option{background:#282724;color:#f7f5f0}
-.project-inquiry-form input:focus,.project-inquiry-form select:focus,.project-inquiry-form textarea:focus{border-color:var(--color-bronze);box-shadow:0 0 0 3px rgba(176,141,87,.13)}
-.project-inquiry-form textarea{resize:vertical;min-height:125px}
-.contact-submit-button{display:flex;justify-content:center;align-items:center;gap:12px;width:100%;border:0;background:var(--color-bronze);color:#211f1b;padding:17px 20px;font-size:10px;letter-spacing:.14em;font-weight:700;cursor:pointer;transition:transform .2s,background .2s}
-.contact-submit-button:hover{transform:translateY(-2px);background:#c3a16e}
-.contact-form-status{font-size:12px;line-height:1.7;color:#e4c99e;padding:12px 14px;border-left:2px solid var(--color-bronze);background:rgba(176,141,87,.09)}
-.contact-form-disclaimer{font-size:10px;line-height:1.6;color:#89857d}
-.contact-form-bottom{border-color:rgba(255,255,255,.13);color:#89857d;margin-top:30px}
-@media(max-width:800px){.contact-page-grid{grid-template-columns:1fr;gap:35px}.contact-info{padding-top:0}.contact-form-panel{padding:28px}}
-@media(max-width:520px){.contact-field-row{grid-template-columns:1fr}.contact-form-bottom{flex-direction:column}.contact-hero h1{font-size:48px}}
+.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin-top:6px}
+.contact-whatsapp-button{background:#25d366;color:#fff}
+.contact-whatsapp-button:hover{background:#1ebe5a}
