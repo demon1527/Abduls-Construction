@@ -39,7 +39,7 @@ export default function ContactPage() {
               <Clock3 size={20} />
               <div><strong>Every project starts somewhere</strong><p>Give us an overview, even if your plans are still taking shape.</p></div>
             </div>
-            <div className="contact-side-note"><span>ABDUL’S CONSTRUCTION</span><span>BUILT WITH CARE. BUILT TO LAST.</span></div>
+            <div className="contact-side-note"><span>ARCLINE ASSOCIATES</span><span>BUILT WITH CARE. BUILT TO LAST.</span></div>
           </div>
 
           <div className="contact-form-panel">
