@@ -23,7 +23,7 @@ export default function Navbar() {
         <button className="navbar-toggle" onClick={() => setMenuOpen((open) => !open)} aria-label={menuOpen ? "Close menu" : "Open menu"} aria-expanded={menuOpen}>
           {menuOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
-        <a href="/" className="navbar-logo" onClick={() => setMenuOpen(false)}><img src="/logo/logo.png" alt="Abdul's Construction" /></a>
+        <a href="/" className="navbar-logo" onClick={() => setMenuOpen(false)}><img src="/logo/logo.png" alt="Arcline Associates" /></a>
         <a href="/contact" className="navbar-contact"><span>Start a Project</span><ArrowUpRight size={18} /></a>
         <nav className={`navbar-mobile-menu ${menuOpen ? "active" : ""}`} aria-label="Main navigation">
           {navLinks.map((link) => <a key={link.name} href={link.href} onClick={() => setMenuOpen(false)}>{link.name}<ArrowUpRight size={16} /></a>)}
