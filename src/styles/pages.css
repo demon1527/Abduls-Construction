@@ -136,3 +136,15 @@
 .contact-form-bottom{border-color:rgba(255,255,255,.13);color:#89857d;margin-top:30px}
 @media(max-width:800px){.contact-page-grid{grid-template-columns:1fr;gap:35px}.contact-info{padding-top:0}.contact-form-panel{padding:28px}}
 @media(max-width:520px){.contact-field-row{grid-template-columns:1fr}.contact-form-bottom{flex-direction:column}.contact-hero h1{font-size:48px}}
+
+/* Projects page — portfolio card */
+.projects-list{margin-top:58px}
+.project-list-card{display:grid;grid-template-columns:1.05fr 1fr;background:#eae7e0;border:1px solid rgba(0,0,0,.08);overflow:hidden}
+.project-list-image{background:#d7d5d0;min-height:430px;display:flex;align-items:flex-start;justify-content:flex-start;padding:25px}
+.project-list-image span{font-size:10px;letter-spacing:.16em;font-weight:700;color:#66635d;border:1px solid rgba(0,0,0,.18);padding:9px 12px}
+.project-list-copy{padding:clamp(30px,5vw,64px);display:flex;flex-direction:column;justify-content:center}
+.project-list-copy h3{font:400 clamp(34px,4vw,54px)/1.1 var(--font-heading);margin:22px 0}
+.project-list-copy h3 em{font-style:italic;color:var(--color-bronze)}
+.project-list-copy>p:not(.page-eyebrow){font-size:14px;line-height:1.85;color:#77736c;max-width:440px}
+.project-list-meta{font-size:10px;letter-spacing:.16em;color:#777;margin-top:34px;padding-top:20px;border-top:1px solid rgba(0,0,0,.12)}
+@media(max-width:800px){.project-list-card{grid-template-columns:1fr}.project-list-image{min-height:300px}.project-list-copy{padding:32px}}
